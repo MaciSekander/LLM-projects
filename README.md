@@ -30,19 +30,19 @@ LLM-projects/
 
 ## 🔍 Project Highlights
 
-### HW2 — Retrieval & Agents
+### Retrieval & Agents
 - **Seq2Seq Chatbot**: Built a conversational chatbot using sequence-to-sequence architecture
 - **HNSW Approximate Nearest Neighbors**: Implemented Hierarchical Navigable Small World graphs for fast vector search
 - **Multilingual RAG**: Retrieval-Augmented Generation pipeline supporting multiple languages
 - **ReAct Agent**: Reasoning + Acting agent that interleaves thinking and tool use
 
-### HW3 — Training & Evaluation
+### Training & Evaluation
 - **ROUGE-L Evaluation**: Implemented ROUGE-L scoring for text summarization evaluation
 - **Fine-tuning**: Fine-tuned a pre-trained language model on a downstream task
 - **Pretraining**: Explored pretraining objectives and techniques
 - **Quantization**: Applied model quantization to reduce model size and inference cost
 
-### HW4 — Advanced LLM Techniques
+### Advanced LLM Techniques
 - **Function Calling**: Enabled LLMs to call external functions and APIs
 - **Multi-Agent Systems**: Coordinated multiple AI agents to solve complex tasks
 - **RL & DPO**: Applied Reinforcement Learning from Human Feedback and Direct Preference Optimization

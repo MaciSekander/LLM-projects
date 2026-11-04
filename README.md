@@ -1,5 +1,10 @@
 # LLM Projects
 
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Transformers-yellow)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 A collection of hands-on projects and assignments exploring Large Language Models and Generative AI techniques, completed as part of coursework at Columbia University.
 
 ---
